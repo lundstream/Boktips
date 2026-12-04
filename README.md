@@ -20,6 +20,7 @@ Språkrekommendation per bok:
 - [Kritikerna](#kritikerna)
 - [Klassiker](#klassiker)
 - [Sture Dahlström](#sture-dahlström)
+- [Samtidshistoria och geopolitik](#samtidshistoria-och-geopolitik)
 - [Läsordning](#läsordning)
 
 ## På kö
@@ -148,6 +149,10 @@ Sveriges främste beatförfattare (1922 till 2001), jazzmusiker från Huskvarna.
 - [ ] `SV` **Tango för enbenta** av Sture Dahlström (1981). En avhoppad metallarbetare som vägrar anpassa sig.
 - [ ] `SV` **Huggormens tid** av Sture Dahlström. Fristående fortsättning på Tango för enbenta.
 - [ ] `SV` **Jag tänker ofta på Céline** av Sture Dahlström (1994). Sen och mer litterär, för den som redan är såld.
+
+## Samtidshistoria och geopolitik
+
+- [ ] `EN` **Provoked: How Washington Started the New Cold War with Russia and the Catastrophe in Ukraine** av Scott Horton (2024). Driver tesen att USA:s Rysslandspolitik efter kalla kriget, framför allt Natos utvidgning österut, ledde fram till kriget i Ukraina. En debattbok som tar tydlig ställning i en omstridd fråga. Cirka 700 sidor i tryck.
 
 ## Läsordning
 
