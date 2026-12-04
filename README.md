@@ -12,6 +12,7 @@ Min läslista med korta beskrivningar. Bocka av med `[x]` när en bok är utläs
 - [Evolution och vetenskap](#evolution-och-vetenskap)
 - [Skepticism och filosofi](#skepticism-och-filosofi)
 - [Kritikerna](#kritikerna)
+- [Klassiker](#klassiker)
 - [Läsordning](#läsordning)
 
 ## På kö
@@ -84,8 +85,48 @@ Svar på The God Delusion, för den som vill pröva argumenten.
 - [ ] **The Dawkins Delusion?** av Alister McGrath (2007). Kort, direkt bemötande från en teolog med bakgrund i molekylärbiologi.
 - [ ] **The Experience of God** av David Bentley Hart (2013). Menar att Dawkins argumenterar mot ett annat gudsbegrepp än det de klassiska traditionerna försvarar.
 
+## Klassiker
+
+Böcker som håller för omläsning och som de flesta faktiskt tycker om.
+
+### Korta, bra att börja med
+
+- [ ] **Främlingen** av Albert Camus (1942). En man begår ett meningslöst brott och vägrar låtsas känna något han inte känner. Under 150 sidor.
+- [ ] **Möss och människor** av John Steinbeck (1937). Två lantarbetare och en dröm som inte håller. Läst på en kväll.
+- [ ] **Förvandlingen** av Franz Kafka (1915). En man vaknar som en skalbagge, och det värsta är hur familjen reagerar.
+- [ ] **Flugornas herre** av William Golding (1954). Skolpojkar strandar på en ö och civilisationen rämnar.
+- [ ] **Den gamle och havet** av Ernest Hemingway (1952). En fiskare, en fisk, och inget ord för mycket.
+
+### De stora romanerna
+
+- [ ] **Brott och straff** av Fjodor Dostojevskij (1866). En student mördar för en idé och bryts ned av sitt eget samvete.
+- [ ] **Greven av Monte Cristo** av Alexandre Dumas (1844). Den ultimata hämndhistorien. Tjock, men den går fort.
+- [ ] **Den store Gatsby** av F. Scott Fitzgerald (1925). Rikedom, längtan och självbedrägeri i 1920-talets USA.
+- [ ] **Dödssynden** av Harper Lee (1960). Rättegång och rasism i amerikanska södern, sett genom ett barns ögon.
+- [ ] **Hundra år av ensamhet** av Gabriel García Márquez (1967). En släkt i sju generationer där det övernaturliga är vardag.
+
+### Svart humor och krig
+
+- [ ] **Moment 22** av Joseph Heller (1961). Krigets byråkrati som ren absurdism.
+- [ ] **Slakthus 5** av Kurt Vonnegut (1969). Bombningen av Dresden berättad med tidsresor och utomjordingar.
+
+### Klassiker inom science fiction
+
+- [ ] **Frankenstein** av Mary Shelley (1818). Genrens ursprung, och mer en tragedi om ansvar än en skräckhistoria.
+- [ ] **Fahrenheit 451** av Ray Bradbury (1953). Brandmän som bränner böcker. Hör ihop med 1984 och Du sköna nya värld.
+- [ ] **Liftarens guide till galaxen** av Douglas Adams (1979). Bra motvikt när allt annat på listan är tungt.
+- [ ] **Blommor till Algernon** av Daniel Keyes (1966). En man får sin intelligens förhöjd på konstgjord väg. Kort och drabbande.
+
+### Svenska
+
+- [ ] **Aniara** av Harry Martinson (1956). Ett rymdskepp på drift ut ur solsystemet, skrivet som diktepos.
+- [ ] **Doktor Glas** av Hjalmar Söderberg (1905). En läkare överväger ett mord. Kort, elegant och förvånansvärt modern.
+- [ ] **Utvandrarna** av Vilhelm Moberg (1949). Första delen i eposet om emigrationen till Amerika.
+
 ## Läsordning
 
 Förslag: 1984, Djurfarmen, Dune, Dune Messiah, The Three-Body Problem. Växla sedan mellan serierna.
 
 Om bara en bok per stil ska väljas: Kallocain, Hyperion, Children of Time och The Demon-Haunted World.
+
+Fem klassiker att börja med: Främlingen, Moment 22, Brott och straff, Aniara och Blommor till Algernon.
