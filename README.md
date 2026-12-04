@@ -19,6 +19,7 @@ Språkrekommendation per bok:
 - [Skepticism och filosofi](#skepticism-och-filosofi)
 - [Kritikerna](#kritikerna)
 - [Klassiker](#klassiker)
+- [Sture Dahlström](#sture-dahlström)
 - [Läsordning](#läsordning)
 
 ## På kö
@@ -128,6 +129,25 @@ Böcker som håller för omläsning och som de flesta faktiskt tycker om.
 - [ ] `SV` **Aniara** av Harry Martinson (1956). Ett rymdskepp på drift ut ur solsystemet, skrivet som diktepos. Förlorar mycket i översättning.
 - [ ] `SV` **Doktor Glas** av Hjalmar Söderberg (1905). En läkare överväger ett mord. Kort, elegant och förvånansvärt modern.
 - [ ] `SV` **Utvandrarna** av Vilhelm Moberg (1949). Första delen i eposet om emigrationen till Amerika.
+
+## Sture Dahlström
+
+Sveriges främste beatförfattare (1922 till 2001), jazzmusiker från Huskvarna. Vildsint, burlesk och frispråkig, med fantasin mot rutinen som genomgående tema. Läses på svenska, prosan bygger på rytm och ordlekar.
+
+### Börja här
+
+- [ ] `SV` **Den galopperande svensken** av Sture Dahlström (1977). Hans mest kända. Den självutnämnde operaförfattaren Wasa Bergman drar fram genom USA. Dahlström på full volym.
+- [ ] `SV` **Änglar blåser hårt** av Sture Dahlström (1961). Debuten och den mest lättillgängliga. En jazzroman om att bryta upp och ge sig iväg.
+- [ ] `SV` **Gökmannen** av Sture Dahlström. Kultboken. En ren skröna med den absurda humor han är mest älskad för.
+
+### Fortsättning
+
+- [ ] `SV` **Kaktusstigen** av Sture Dahlström (1962). Fortsätter i debutens spår, om konsten att komma loss.
+- [ ] `SV` **En fot i regnbågen** av Sture Dahlström (1964). Tredje boken på samma tema, skriven efter resor i Marocko och Sahara.
+- [ ] `SV` **Tuppdagg** av Sture Dahlström. Skröna om hans första tid som jazzmusiker, med vapenfabriken i bakgrunden.
+- [ ] `SV` **Tango för enbenta** av Sture Dahlström (1981). En avhoppad metallarbetare som vägrar anpassa sig.
+- [ ] `SV` **Huggormens tid** av Sture Dahlström. Fristående fortsättning på Tango för enbenta.
+- [ ] `SV` **Jag tänker ofta på Céline** av Sture Dahlström (1994). Sen och mer litterär, för den som redan är såld.
 
 ## Läsordning
 
