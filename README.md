@@ -159,6 +159,7 @@ Varför det blev krig i Ukraina är en fråga där forskare är oeniga om orsake
 - [ ] `DE` **Europas strategischer Irrtum** av Jeffrey Sachs (2026). Ekonomen från Columbia hävdar att Europas syn på Ryssland sedan 1800-talet präglats av misstro, och att det ledde till en misslyckad fredsordning efter 1990. Argumenterar i samma riktning som Horton, men med Europa i stället för USA i centrum. Utgiven på tyska, 336 sidor.
 - [ ] `EN` **Not One Inch: America, Russia, and the Making of Post-Cold War Stalemate** av M. E. Sarotte (2021). Akademisk historik över Natos utvidgning 1989 till 1999, byggd på arkivmaterial. Kritisk mot hur utvidgningen genomfördes, men visar också att något bindande löfte till Moskva aldrig skrevs ned. Cirka 550 sidor.
 - [ ] `EN` **The Russo-Ukrainian War: The Return of History** av Serhii Plokhy (2023). En Harvardhistoriker med rötter i Ukraina förklarar kriget utifrån Rysslands och Ukrainas egen historia: imperiets upplösning och rysk vägran att acceptera ukrainsk självständighet. Cirka 400 sidor.
+- [ ] `EN` **The Road to Unfreedom: Russia, Europe, America** av Timothy Snyder (2018). Yalehistorikern beskriver hur ideologin i Putins Ryssland växte fram och spreds västerut, med annekteringen av Krim 2014 som vändpunkt. Står för synen att kriget drivs inifrån Ryssland. Skriven före den fullskaliga invasionen. Cirka 350 sidor.
 
 ## Läsordning
 
