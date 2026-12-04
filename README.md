@@ -152,7 +152,11 @@ Sveriges främste beatförfattare (1922 till 2001), jazzmusiker från Huskvarna.
 
 ## Samtidshistoria och geopolitik
 
+Varför det blev krig i Ukraina är en fråga där forskare är oeniga om orsakerna. Böckerna nedan ger olika svar och läses bäst tillsammans.
+
 - [ ] `EN` **Provoked: How Washington Started the New Cold War with Russia and the Catastrophe in Ukraine** av Scott Horton (2024). Driver tesen att USA:s Rysslandspolitik efter kalla kriget, framför allt Natos utvidgning österut, ledde fram till kriget i Ukraina. En debattbok som tar tydlig ställning i en omstridd fråga. Cirka 700 sidor i tryck.
+- [ ] `EN` **Not One Inch: America, Russia, and the Making of Post-Cold War Stalemate** av M. E. Sarotte (2021). Akademisk historik över Natos utvidgning 1989 till 1999, byggd på arkivmaterial. Kritisk mot hur utvidgningen genomfördes, men visar också att något bindande löfte till Moskva aldrig skrevs ned. Cirka 550 sidor.
+- [ ] `EN` **The Russo-Ukrainian War: The Return of History** av Serhii Plokhy (2023). En Harvardhistoriker med rötter i Ukraina förklarar kriget utifrån Rysslands och Ukrainas egen historia: imperiets upplösning och rysk vägran att acceptera ukrainsk självständighet. Cirka 400 sidor.
 
 ## Läsordning
 
