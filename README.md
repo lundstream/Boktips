@@ -2,6 +2,12 @@
 
 Min läslista med korta beskrivningar. Bocka av med `[x]` när en bok är utläst.
 
+Språkrekommendation per bok:
+
+- `SV`: läs på svenska. Svenska original, samt översättningar från franska, tyska, ryska och spanska där den svenska utgåvan är bra.
+- `EN`: läs på engelska. Engelska original, samt böcker där den engelska översättningen är den etablerade. Där det finns en svensk titel står originaltiteln inom parentes.
+- `SV/EN`: välj efter utgåva, se kommentaren på raden.
+
 ## Innehåll
 
 - [På kö](#på-kö)
@@ -17,73 +23,73 @@ Min läslista med korta beskrivningar. Bocka av med `[x]` när en bok är utläs
 
 ## På kö
 
-- [ ] **1984** av George Orwell (1949). Totalitär övervakningsstat där även tanken är brottslig. Läser just nu.
-- [ ] **Djurfarmen** av George Orwell (1945). Kort satir om en revolution som ruttnar inifrån. Går att läsa på en kväll.
-- [ ] **Dune** av Frank Herbert (1965). Ökenplanet, maktspel, ekologi och religion. Första boken fungerar fristående.
-- [ ] **Dune Messiah** av Frank Herbert (1969). Kort uppföljare som ändrar hur man ser på den första boken.
-- [ ] **Children of Dune** och **God Emperor of Dune** av Frank Herbert. Nästa etapp. God Emperor är seriens märkligaste och mest filosofiska del.
-- [ ] **Heretics of Dune** och **Chapterhouse: Dune** av Frank Herbert. Utspelar sig långt senare med nya personer. Slutar öppet.
-- [ ] **The Three-Body Problem** av Liu Cixin (2008). Första kontakt med en främmande civilisation, med start i kulturrevolutionens Kina. Tar tid på sig att komma igång.
-- [ ] **The Dark Forest** av Liu Cixin. Tvåan i trilogin och den de flesta håller högst.
-- [ ] **Death's End** av Liu Cixin. Avslutningen, som går betydligt längre i skala än man tror är möjligt.
-- [ ] **The God Delusion** av Richard Dawkins (2006). Argumenterar för att gudstro saknar stöd och att moral inte behöver religion.
+- [ ] `EN` **1984** av George Orwell (1949). Totalitär övervakningsstat där även tanken är brottslig. Läser just nu. Nyspråket är konstruerat på engelska.
+- [ ] `EN` **Djurfarmen** (Animal Farm) av George Orwell (1945). Kort satir om en revolution som ruttnar inifrån. Går att läsa på en kväll.
+- [ ] `EN` **Dune** av Frank Herbert (1965). Ökenplanet, maktspel, ekologi och religion. Första boken fungerar fristående. Terminologin är Herberts egen och fungerar bäst i original.
+- [ ] `EN` **Dune Messiah** av Frank Herbert (1969). Kort uppföljare som ändrar hur man ser på den första boken.
+- [ ] `EN` **Children of Dune** och **God Emperor of Dune** av Frank Herbert. Nästa etapp. God Emperor är seriens märkligaste och mest filosofiska del.
+- [ ] `EN` **Heretics of Dune** och **Chapterhouse: Dune** av Frank Herbert. Utspelar sig långt senare med nya personer. Slutar öppet.
+- [ ] `EN` **The Three-Body Problem** av Liu Cixin (2008). Första kontakt med en främmande civilisation, med start i kulturrevolutionens Kina. Tar tid på sig att komma igång. Den engelska översättningen av Ken Liu är hyllad.
+- [ ] `EN` **The Dark Forest** av Liu Cixin. Tvåan i trilogin och den de flesta håller högst.
+- [ ] `EN` **Death's End** av Liu Cixin. Avslutningen, som går betydligt längre i skala än man tror är möjligt.
+- [ ] `EN` **The God Delusion** av Richard Dawkins (2006). Argumenterar för att gudstro saknar stöd och att moral inte behöver religion.
 
 ## Dystopi och övervakning
 
 I stil med 1984.
 
-- [ ] **Kallocain** av Karin Boye (1940). Svensk klassiker om en stat som uppfinner ett sanningsserum. Skrevs före 1984 och är minst lika obehaglig.
-- [ ] **Du sköna nya värld** av Aldous Huxley (1932). Motpolen till Orwell: folk kontrolleras med njutning i stället för rädsla.
-- [ ] **Vi** av Jevgenij Zamjatin (1924). Den ryska roman som Orwell själv inspirerades av.
-- [ ] **Tjänarinnans berättelse** av Margaret Atwood (1985). Nyare dystopi med samma klaustrofobiska känsla.
+- [ ] `SV` **Kallocain** av Karin Boye (1940). Svensk klassiker om en stat som uppfinner ett sanningsserum. Skrevs före 1984 och är minst lika obehaglig.
+- [ ] `EN` **Du sköna nya värld** (Brave New World) av Aldous Huxley (1932). Motpolen till Orwell: folk kontrolleras med njutning i stället för rädsla.
+- [ ] `SV` **Vi** av Jevgenij Zamjatin (1924). Den ryska roman som Orwell själv inspirerades av.
+- [ ] `EN` **Tjänarinnans berättelse** (The Handmaid's Tale) av Margaret Atwood (1985). Nyare dystopi med samma klaustrofobiska känsla.
 
 ## Stora världsbyggen
 
 I stil med Dune.
 
-- [ ] **Hyperion** av Dan Simmons (1989). Sju pilgrimer berättar varsin historia på väg mot något ofattbart.
-- [ ] **Mörkrets vänstra hand** av Ursula K. Le Guin (1969). En ensam diplomat på en isplanet, med genomtänkt kultur och politik.
-- [ ] **Stiftelsen** av Isaac Asimov (1951). Ett galaktiskt imperiums fall, planerat över tusen år.
+- [ ] `EN` **Hyperion** av Dan Simmons (1989). Sju pilgrimer berättar varsin historia på väg mot något ofattbart.
+- [ ] `EN` **Mörkrets vänstra hand** (The Left Hand of Darkness) av Ursula K. Le Guin (1969). En ensam diplomat på en isplanet, med genomtänkt kultur och politik.
+- [ ] `EN` **Stiftelsen** (Foundation) av Isaac Asimov (1951). Ett galaktiskt imperiums fall, planerat över tusen år.
 
 ## Idétung science fiction
 
 I stil med The Three-Body Problem.
 
-- [ ] **Children of Time** av Adrian Tchaikovsky (2015). En civilisation växer fram över årtusenden, från ett oväntat håll.
-- [ ] **Blindsight** av Peter Watts (2006). Första kontakt med något verkligt främmande. Tät och krävande.
-- [ ] **Solaris** av Stanisław Lem (1961). Kort och filosofisk, om gränsen för vad människan kan förstå.
-- [ ] **Möte med Rama** av Arthur C. Clarke (1973). Ett enormt främmande föremål driver in i solsystemet. Ren upptäckarglädje.
+- [ ] `EN` **Children of Time** av Adrian Tchaikovsky (2015). En civilisation växer fram över årtusenden, från ett oväntat håll.
+- [ ] `EN` **Blindsight** av Peter Watts (2006). Första kontakt med något verkligt främmande. Tät och krävande.
+- [ ] `SV/EN` **Solaris** av Stanisław Lem (1961). Kort och filosofisk, om gränsen för vad människan kan förstå. Undvik den äldre engelska utgåvan, som är översatt via franska. Välj Bill Johnstons översättning från 2011 eller den svenska.
+- [ ] `EN` **Möte med Rama** (Rendezvous with Rama) av Arthur C. Clarke (1973). Ett enormt främmande föremål driver in i solsystemet. Ren upptäckarglädje.
 
 ## Religionskritik
 
 I stil med The God Delusion.
 
-- [ ] **God Is Not Great** av Christopher Hitchens (2007). På svenska: Du store Gud? Vassare och mer litterär än Dawkins, med fokus på historia och politik.
-- [ ] **The End of Faith** av Sam Harris (2004). Boken som startade vågen, skriven efter 11 september.
-- [ ] **Letter to a Christian Nation** av Sam Harris (2006). Hans korta version, läst på en kväll.
-- [ ] **Breaking the Spell** av Daniel Dennett (2006). Den lugnaste av de fyra. Frågar varför religion uppstår och sprids.
-- [ ] **Tro och vetande** av Ingemar Hedenius (1949). Boken som satte igång den svenska religionsdebatten.
-- [ ] **Tro och vetande 2.0** av Christer Sturmark (2015). Modern svensk uppföljare.
+- [ ] `EN` **God Is Not Great** av Christopher Hitchens (2007). På svenska: Du store Gud? Vassare och mer litterär än Dawkins, med fokus på historia och politik.
+- [ ] `EN` **The End of Faith** av Sam Harris (2004). Boken som startade vågen, skriven efter 11 september.
+- [ ] `EN` **Letter to a Christian Nation** av Sam Harris (2006). Hans korta version, läst på en kväll.
+- [ ] `EN` **Breaking the Spell** av Daniel Dennett (2006). Den lugnaste av de fyra. Frågar varför religion uppstår och sprids.
+- [ ] `SV` **Tro och vetande** av Ingemar Hedenius (1949). Boken som satte igång den svenska religionsdebatten.
+- [ ] `SV` **Tro och vetande 2.0** av Christer Sturmark (2015). Modern svensk uppföljare.
 
 ## Evolution och vetenskap
 
 Mer Dawkins.
 
-- [ ] **Den själviska genen** av Richard Dawkins (1976). Hans genombrott: evolutionen sedd ur genens perspektiv.
-- [ ] **The Blind Watchmaker** av Richard Dawkins (1986). Hur komplexitet uppstår utan en designer.
-- [ ] **The Greatest Show on Earth** av Richard Dawkins (2009). En genomgång av bevisen för evolutionen.
+- [ ] `EN` **Den själviska genen** (The Selfish Gene) av Richard Dawkins (1976). Hans genombrott: evolutionen sedd ur genens perspektiv.
+- [ ] `EN` **The Blind Watchmaker** av Richard Dawkins (1986). Hur komplexitet uppstår utan en designer.
+- [ ] `EN` **The Greatest Show on Earth** av Richard Dawkins (2009). En genomgång av bevisen för evolutionen.
 
 ## Skepticism och filosofi
 
-- [ ] **The Demon-Haunted World** av Carl Sagan (1995). Hur man skiljer vetenskap från pseudovetenskap. Varm i tonen.
-- [ ] **Why I Am Not a Christian** av Bertrand Russell (1927). Korta, eleganta essäer.
+- [ ] `EN` **The Demon-Haunted World** av Carl Sagan (1995). Hur man skiljer vetenskap från pseudovetenskap. Varm i tonen.
+- [ ] `EN` **Why I Am Not a Christian** av Bertrand Russell (1927). Korta, eleganta essäer.
 
 ## Kritikerna
 
 Svar på The God Delusion, för den som vill pröva argumenten.
 
-- [ ] **The Dawkins Delusion?** av Alister McGrath (2007). Kort, direkt bemötande från en teolog med bakgrund i molekylärbiologi.
-- [ ] **The Experience of God** av David Bentley Hart (2013). Menar att Dawkins argumenterar mot ett annat gudsbegrepp än det de klassiska traditionerna försvarar.
+- [ ] `EN` **The Dawkins Delusion?** av Alister McGrath (2007). Kort, direkt bemötande från en teolog med bakgrund i molekylärbiologi.
+- [ ] `EN` **The Experience of God** av David Bentley Hart (2013). Menar att Dawkins argumenterar mot ett annat gudsbegrepp än det de klassiska traditionerna försvarar.
 
 ## Klassiker
 
@@ -91,37 +97,37 @@ Böcker som håller för omläsning och som de flesta faktiskt tycker om.
 
 ### Korta, bra att börja med
 
-- [ ] **Främlingen** av Albert Camus (1942). En man begår ett meningslöst brott och vägrar låtsas känna något han inte känner. Under 150 sidor.
-- [ ] **Möss och människor** av John Steinbeck (1937). Två lantarbetare och en dröm som inte håller. Läst på en kväll.
-- [ ] **Förvandlingen** av Franz Kafka (1915). En man vaknar som en skalbagge, och det värsta är hur familjen reagerar.
-- [ ] **Flugornas herre** av William Golding (1954). Skolpojkar strandar på en ö och civilisationen rämnar.
-- [ ] **Den gamle och havet** av Ernest Hemingway (1952). En fiskare, en fisk, och inget ord för mycket.
+- [ ] `SV` **Främlingen** av Albert Camus (1942). En man begår ett meningslöst brott och vägrar låtsas känna något han inte känner. Under 150 sidor. Jan Stolpes nyöversättning rekommenderas.
+- [ ] `EN` **Möss och människor** (Of Mice and Men) av John Steinbeck (1937). Två lantarbetare och en dröm som inte håller. Läst på en kväll.
+- [ ] `SV` **Förvandlingen** av Franz Kafka (1915). En man vaknar som en skalbagge, och det värsta är hur familjen reagerar.
+- [ ] `EN` **Flugornas herre** (Lord of the Flies) av William Golding (1954). Skolpojkar strandar på en ö och civilisationen rämnar.
+- [ ] `EN` **Den gamle och havet** (The Old Man and the Sea) av Ernest Hemingway (1952). En fiskare, en fisk, och inget ord för mycket.
 
 ### De stora romanerna
 
-- [ ] **Brott och straff** av Fjodor Dostojevskij (1866). En student mördar för en idé och bryts ned av sitt eget samvete.
-- [ ] **Greven av Monte Cristo** av Alexandre Dumas (1844). Den ultimata hämndhistorien. Tjock, men den går fort.
-- [ ] **Den store Gatsby** av F. Scott Fitzgerald (1925). Rikedom, längtan och självbedrägeri i 1920-talets USA.
-- [ ] **Dödssynden** av Harper Lee (1960). Rättegång och rasism i amerikanska södern, sett genom ett barns ögon.
-- [ ] **Hundra år av ensamhet** av Gabriel García Márquez (1967). En släkt i sju generationer där det övernaturliga är vardag.
+- [ ] `SV` **Brott och straff** av Fjodor Dostojevskij (1866). En student mördar för en idé och bryts ned av sitt eget samvete.
+- [ ] `SV/EN` **Greven av Monte Cristo** av Alexandre Dumas (1844). Den ultimata hämndhistorien. Tjock, men den går fort. Kontrollera att utgåvan är oavkortad. På engelska är Robin Buss översättning hos Penguin komplett.
+- [ ] `EN` **Den store Gatsby** (The Great Gatsby) av F. Scott Fitzgerald (1925). Rikedom, längtan och självbedrägeri i 1920-talets USA.
+- [ ] `EN` **Dödssynden** (To Kill a Mockingbird) av Harper Lee (1960). Rättegång och rasism i amerikanska södern, sett genom ett barns ögon.
+- [ ] `SV` **Hundra år av ensamhet** av Gabriel García Márquez (1967). En släkt i sju generationer där det övernaturliga är vardag.
 
 ### Svart humor och krig
 
-- [ ] **Moment 22** av Joseph Heller (1961). Krigets byråkrati som ren absurdism.
-- [ ] **Slakthus 5** av Kurt Vonnegut (1969). Bombningen av Dresden berättad med tidsresor och utomjordingar.
+- [ ] `EN` **Moment 22** (Catch-22) av Joseph Heller (1961). Krigets byråkrati som ren absurdism.
+- [ ] `EN` **Slakthus 5** (Slaughterhouse-Five) av Kurt Vonnegut (1969). Bombningen av Dresden berättad med tidsresor och utomjordingar.
 
 ### Klassiker inom science fiction
 
-- [ ] **Frankenstein** av Mary Shelley (1818). Genrens ursprung, och mer en tragedi om ansvar än en skräckhistoria.
-- [ ] **Fahrenheit 451** av Ray Bradbury (1953). Brandmän som bränner böcker. Hör ihop med 1984 och Du sköna nya värld.
-- [ ] **Liftarens guide till galaxen** av Douglas Adams (1979). Bra motvikt när allt annat på listan är tungt.
-- [ ] **Blommor till Algernon** av Daniel Keyes (1966). En man får sin intelligens förhöjd på konstgjord väg. Kort och drabbande.
+- [ ] `EN` **Frankenstein** av Mary Shelley (1818). Genrens ursprung, och mer en tragedi om ansvar än en skräckhistoria.
+- [ ] `EN` **Fahrenheit 451** av Ray Bradbury (1953). Brandmän som bränner böcker. Hör ihop med 1984 och Du sköna nya värld.
+- [ ] `EN` **Liftarens guide till galaxen** (The Hitchhiker's Guide to the Galaxy) av Douglas Adams (1979). Bra motvikt när allt annat på listan är tungt.
+- [ ] `EN` **Blommor till Algernon** (Flowers for Algernon) av Daniel Keyes (1966). En man får sin intelligens förhöjd på konstgjord väg. Kort och drabbande. Berättarens stavning förändras genom boken, vilket märks bäst i original.
 
 ### Svenska
 
-- [ ] **Aniara** av Harry Martinson (1956). Ett rymdskepp på drift ut ur solsystemet, skrivet som diktepos.
-- [ ] **Doktor Glas** av Hjalmar Söderberg (1905). En läkare överväger ett mord. Kort, elegant och förvånansvärt modern.
-- [ ] **Utvandrarna** av Vilhelm Moberg (1949). Första delen i eposet om emigrationen till Amerika.
+- [ ] `SV` **Aniara** av Harry Martinson (1956). Ett rymdskepp på drift ut ur solsystemet, skrivet som diktepos. Förlorar mycket i översättning.
+- [ ] `SV` **Doktor Glas** av Hjalmar Söderberg (1905). En läkare överväger ett mord. Kort, elegant och förvånansvärt modern.
+- [ ] `SV` **Utvandrarna** av Vilhelm Moberg (1949). Första delen i eposet om emigrationen till Amerika.
 
 ## Läsordning
 
